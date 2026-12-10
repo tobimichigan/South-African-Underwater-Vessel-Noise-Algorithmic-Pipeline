@@ -1,0 +1,11 @@
+{
+  "fractions": {
+    "train": 0.4,
+    "holdout": 0.3,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "leak_checks": "passed",
+  "augmented_train_rows": 80000,
+  "duplicate_windows_within_split": 5942
+}

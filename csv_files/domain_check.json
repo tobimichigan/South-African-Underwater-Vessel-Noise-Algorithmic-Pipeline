@@ -1,0 +1,19 @@
+{
+  "adversarial_auc": 0.9277368161848765,
+  "top_separating_features": {
+    "minute_rank_14": 0.0884,
+    "band_max_32": 0.0182,
+    "low_high_coherence": 0.0115,
+    "observed_frac": 0.0079,
+    "band_mean_6310": 0.0051,
+    "level_total": 0.0044,
+    "band_min_200": 0.0036,
+    "minute_rank_11": 0.0035,
+    "pca_11": 0.0027,
+    "band_max_2512": 0.0025,
+    "pca_4": 0.0025,
+    "pca_9": 0.0023
+  },
+  "train_missing_overall": 0.042034166666666664,
+  "test_missing_overall": 0.03262222222222222
+}
