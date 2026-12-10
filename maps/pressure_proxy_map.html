@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_76b663e1367edd9489f563057f2cb5c1 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_76b663e1367edd9489f563057f2cb5c1" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_76b663e1367edd9489f563057f2cb5c1 = L.map(
+                "map_76b663e1367edd9489f563057f2cb5c1",
+                {
+                    center: [-32.86576455555556, 25.348286999999996],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_67f25c0a4dcef398f681b0c5bad8ad67 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u2014 Esri, HERE, Garmin, OpenStreetMap contributors",
+    "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_67f25c0a4dcef398f681b0c5bad8ad67.addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+            var circle_marker_06eaef3eba8e3c613cb2885cc6547deb = L.circleMarker(
+                [-28.808731, 32.089663],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0402917588443445, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_e1c6245b002954576151ef2ed25e7d55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2e5ce4216da71f0f4e8a2e05553ffda = $(`<div id="html_f2e5ce4216da71f0f4e8a2e05553ffda" style="width: 100.0%; height: 100.0%;">1 Richards Bay: inferred share 0.002 [0.002, 0.003], n=3000, 2017-07-03 02:15:00 to 2024-04-23 11:00:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_e1c6245b002954576151ef2ed25e7d55.setContent(html_f2e5ce4216da71f0f4e8a2e05553ffda);
+            
+        
+
+        circle_marker_06eaef3eba8e3c613cb2885cc6547deb.bindPopup(popup_e1c6245b002954576151ef2ed25e7d55)
+        ;
+
+        
+    
+    
+            var circle_marker_ab149a2a0bf999c55da65a68169a258a = L.circleMarker(
+                [-33.0472, 17.9546],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.030909342229335, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_2d1a01490386a0f3480e6c5092d01dd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24d0158f1ce54919507dfac625422a11 = $(`<div id="html_24d0158f1ce54919507dfac625422a11" style="width: 100.0%; height: 100.0%;">13 Saldhana Bay: inferred share 0.002 [0.001, 0.003], n=2351, 2022-05-17 00:00:00 to 2023-05-29 04:15:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_2d1a01490386a0f3480e6c5092d01dd1.setContent(html_24d0158f1ce54919507dfac625422a11);
+            
+        
+
+        circle_marker_ab149a2a0bf999c55da65a68169a258a.bindPopup(popup_2d1a01490386a0f3480e6c5092d01dd1)
+        ;
+
+        
+    
+    
+            var circle_marker_65ae9e86f4d83991e73a1abe71977815 = L.circleMarker(
+                [-29.90829, 31.05867],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.005995228137511, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_524d8dffd85dd71a55fd283bf14c9b9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3098771a79d2ba377223f03246eeb907 = $(`<div id="html_3098771a79d2ba377223f03246eeb907" style="width: 100.0%; height: 100.0%;">2 Durban: inferred share 0.000 [0.000, 0.000], n=1056, 2025-10-28 00:00:00 to 2025-11-16 23:45:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_524d8dffd85dd71a55fd283bf14c9b9c.setContent(html_3098771a79d2ba377223f03246eeb907);
+            
+        
+
+        circle_marker_65ae9e86f4d83991e73a1abe71977815.bindPopup(popup_524d8dffd85dd71a55fd283bf14c9b9c)
+        ;
+
+        
+    
+    
+            var circle_marker_d2bab936bbe0d8ce3d4c848db0a446a0 = L.circleMarker(
+                [-34.049, 25.709],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.003286886785084, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_25ba1f227c8007785cd038535578baca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55acbb19b92bc75076b765e60542cec8 = $(`<div id="html_55acbb19b92bc75076b765e60542cec8" style="width: 100.0%; height: 100.0%;">3 Cape_Recife: inferred share 0.000 [0.000, 0.000], n=144, 2024-03-18 00:00:00 to 2024-03-23 23:00:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_25ba1f227c8007785cd038535578baca.setContent(html_55acbb19b92bc75076b765e60542cec8);
+            
+        
+
+        circle_marker_d2bab936bbe0d8ce3d4c848db0a446a0.bindPopup(popup_25ba1f227c8007785cd038535578baca)
+        ;
+
+        
+    
+    
+            var circle_marker_865cd34b8f69d02eee23de4c2dec06ca = L.circleMarker(
+                [-33.89823, 26.29143],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0229384265872925, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_57c5cabcea1a00c8d2d6f1c595e7f436 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bfb538aec88f463f6b7e14499bf9a2f4 = $(`<div id="html_bfb538aec88f463f6b7e14499bf9a2f4" style="width: 100.0%; height: 100.0%;">4 Bird Island: inferred share 0.001 [0.000, 0.002], n=696, 2022-06-27 00:00:00 to 2024-06-29 23:45:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_57c5cabcea1a00c8d2d6f1c595e7f436.setContent(html_bfb538aec88f463f6b7e14499bf9a2f4);
+            
+        
+
+        circle_marker_865cd34b8f69d02eee23de4c2dec06ca.bindPopup(popup_57c5cabcea1a00c8d2d6f1c595e7f436)
+        ;
+
+        
+    
+    
+            var circle_marker_690985aea13320ed4647c826daab1a95 = L.circleMarker(
+                [-33.82657, 25.75107],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0180114436952, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_207a076519ecb6212f74faa487b6ec05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54ec0ed5763ae215a9a909bc3880cb04 = $(`<div id="html_54ec0ed5763ae215a9a909bc3880cb04" style="width: 100.0%; height: 100.0%;">5 St Croix Island: inferred share 0.001 [0.001, 0.001], n=3000, 2022-04-11 00:00:00 to 2025-09-20 00:30:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_207a076519ecb6212f74faa487b6ec05.setContent(html_54ec0ed5763ae215a9a909bc3880cb04);
+            
+        
+
+        circle_marker_690985aea13320ed4647c826daab1a95.bindPopup(popup_207a076519ecb6212f74faa487b6ec05)
+        ;
+
+        
+    
+    
+            var circle_marker_70110b8d1bf7fe81c8211d781b71faf4 = L.circleMarker(
+                [-33.989, 25.888],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.000105610864205, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_2c848ab755bc539cf5751ad2227ecce6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3642fceb116d0cd4613b3a24729f4182 = $(`<div id="html_3642fceb116d0cd4613b3a24729f4182" style="width: 100.0%; height: 100.0%;">6 Riy_Banks: inferred share 0.000 [0.000, 0.000], n=94, 2024-04-02 00:00:00 to 2024-04-05 23:00:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_2c848ab755bc539cf5751ad2227ecce6.setContent(html_3642fceb116d0cd4613b3a24729f4182);
+            
+        
+
+        circle_marker_70110b8d1bf7fe81c8211d781b71faf4.bindPopup(popup_2c848ab755bc539cf5751ad2227ecce6)
+        ;
+
+        
+    
+    
+            var circle_marker_8e355d1292f5fe04e9a578743906860f = L.circleMarker(
+                [-34.1245, 24.9494],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.050299267534641, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_c465d6f6b954a90893a9941dbe74bef5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f943d096b20aee87fa2b51b6f74ad0b = $(`<div id="html_0f943d096b20aee87fa2b51b6f74ad0b" style="width: 100.0%; height: 100.0%;">7 St_Francis: inferred share 0.003 [0.001, 0.004], n=1173, 2015-04-21 00:00:00 to 2016-02-04 20:00:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_c465d6f6b954a90893a9941dbe74bef5.setContent(html_0f943d096b20aee87fa2b51b6f74ad0b);
+            
+        
+
+        circle_marker_8e355d1292f5fe04e9a578743906860f.bindPopup(popup_c465d6f6b954a90893a9941dbe74bef5)
+        ;
+
+        
+    
+    
+            var circle_marker_f09803292926b952ac4a21e71d264db8 = L.circleMarker(
+                [-34.14036, 18.44275],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.069408106403778, "stroke": true, "weight": 3}
+            ).addTo(map_76b663e1367edd9489f563057f2cb5c1);
+        
+    
+        var popup_d0c42dc3fe192eb1f8d9b87a6bc26ecb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6bcbf532b7d2dbdbe64b35df2277e29 = $(`<div id="html_a6bcbf532b7d2dbdbe64b35df2277e29" style="width: 100.0%; height: 100.0%;">9 Fish Hoek: inferred share 0.003 [0.001, 0.006], n=537, 2017-11-14 00:00:00 to 2021-09-11 23:45:00. Proxy, not calibrated pressure.</div>`)[0];
+                popup_d0c42dc3fe192eb1f8d9b87a6bc26ecb.setContent(html_a6bcbf532b7d2dbdbe64b35df2277e29);
+            
+        
+
+        circle_marker_f09803292926b952ac4a21e71d264db8.bindPopup(popup_d0c42dc3fe192eb1f8d9b87a6bc26ecb)
+        ;
+
+        
+    
+</script>
+</html>
