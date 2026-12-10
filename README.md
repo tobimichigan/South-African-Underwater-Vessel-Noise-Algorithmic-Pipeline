@@ -1,6 +1,7 @@
 # South-African-Underwater Vessel Noise Algorithmic Pipeline
 
-<img width="1920" height="898" alt="Screenshot 2026-12-10 at 22-27-00" src="https://github.com/user-attachments/assets/9adc01dc-002f-47d8-97c3-0070180c0237" />
+<img width="1920" height="898" alt="South-African-Underwater Vessel  maps" src="https://github.com/user-attachments/assets/1aa8b868-c110-4315-9908-3c857ed14f57" />
+
 
 <p>How much of the sound at South African coastal stations looks like an added vessel? A one-minute, third-octave study with synthetic mixtures, a simple energy baseline and relative maps </p>
 
