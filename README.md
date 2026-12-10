@@ -1,7 +1,7 @@
 # South-African-Underwater Vessel Noise Algorithmic Pipeline
 <p>How much of the sound at South African coastal stations looks like an added vessel? A one-minute, third-octave study with synthetic mixtures, a simple energy baseline and relative maps </p>
 
-<h1>ABSTRCT</h1>
+<h1>ABSTRACT</h1>
 
 <p>We estimate the share of received acoustic energy contributed by an added vessel passage in 15-minute windows of one-minute third-octave levels (25 bands, 31.6 Hz to 7.94 kHz). Because the 1.7 million South African records are unlabelled, a residual convolutional network was trained on controlled energy-domain mixtures of real South African backgrounds and external vessel clips from Ocean Networks Canada, with backgrounds split by station and week and vessel clips split by vessel. On held-out synthetic mixtures with unseen vessels the model scores 0.951 (1 − RMSE) against 0.770 for a received-energy baseline and 0.762 for a constant. That result did not transfer: the same model scored 0.678 on the public leaderboard, and only a post-hoc rescaling fitted to leaderboard feedback lifted it to 0.815. Diagnostics show that the test additions are not reproduced by the ONC or HearMyShip clips we hold. On 18 real windows the model separates windows with added-like spectral structure from controls where the energy baseline does not, but no independent vessel record was available, so we make no attribution claims. Maps report a relative, unitless proxy that is below 0.4 % at every station.</p>
 
